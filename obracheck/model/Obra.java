@@ -165,3 +165,4 @@ public void setFotoUrl(String fotoUrl) {
     this.fotoUrl = fotoUrl;
 }
 }
+
